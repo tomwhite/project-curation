@@ -23,7 +23,7 @@ berllan-electricity,Y,N,Tracking our electricity generation and usage,https://to
 berllan-network,Y,N,How our house network works,,,,home,,https://share.evernote.com/note/921da865-4699-41b3-9406-4e0cf05b9b34,,,Y,N
 binarypi,Y,N,Calculating the nth binary digit of pi,,https://github.com/tomwhite/binarypi,,maths,,,,"Bailey, Borwein and Plouffe",Y,Y
 birdcage,Y,Y,An Arduino recreation of Shannon's Bird Cage,https://github.com/tomwhite/birdcage,https://github.com/tomwhite/birdcage,,"games,gardner,maker",2021-01-01,,,"Gardner, Martin, (1961), More Mathematical Puzzles and Diversions, Penguin Books",Y,Y
-birthday-roots,Y,N,Which year do you need to be born in so that you have a birthday year which is a power of your age?,,https://github.com/tomwhite/birthday-roots,,maths,,,,,Y,Y
+birthday-roots,Y,N,Which year do you need to be born in so that you have a birthday year which is a power of your age?,,https://github.com/tomwhite/birthday-roots,,maths,2015-10-25,,,"Matt Parker, http://www.numberphile.com/videos/birth_years.html",Y,Y
 blockclock,Y,Y,A real digital clock,http://tomwhite.github.io/blockclock/,https://github.com/tomwhite/blockclock,,visualization,2002-01-01,,,,Y,Y
 blockclock-sweep,Y,N,Blockclock as a laser pointer,,,,"visualization,maker",,https://share.evernote.com/note/9144742f-766a-4f0f-8006-00c8be116dbc,,,N,N
 bolus-calc,Y,N,Experiments in calculating insulin bolus amounts for T1D,,,,t1d,,,,,Y,N
@@ -62,7 +62,7 @@ enigma,Y,N,A few New Scientist Enigma puzzle solutions,,,,,,,,,Y,N
 facebender,Y,Y,A project from A. K. Dewdney's 'The Armchair Universe' for producing caricatures.,https://github.com/tomwhite/facebender,https://github.com/tomwhite/facebender,,visualization,2002-04-01,https://share.evernote.com/note/540f22fb-dbb9-4b0a-898e-5c1285217637,,"A. K. Dewdney, 'The Armchair Universe'",Y,Y
 false-summits,Y,Y,Visualizing false summits from GPX route traces,https://tom-e-white.com/false-summits/,https://github.com/tomwhite/false-summits,,"geo,visualization",2025-05-30,https://share.evernote.com/note/2443ea0c-58cc-b628-d59a-19005ab11b78,,,Y,Y
 ffawyddog.com,Y,N,Ffawyddog Phonebox website,https://ffawyddog.com/,https://github.com/tomwhite/ffawyddog.com,,local-community,,https://share.evernote.com/note/8b838a16-69be-4a3a-0172-042b08e33c8f,,,Y,Y
-freeloader,Y,N,Re-creation of a cooperative group game from the Exploratorium in SF,,,,games,,https://share.evernote.com/note/d8ea9e2c-ef50-4f44-b962-1840f2cf426e,,"The Exploratorium, SF",Y,N
+freeloader,Y,Y,Re-creation of a cooperative group game from the Exploratorium in San Francisco,https://tom-e-white.com/freeloader/,https://github.com/tomwhite/freeloader,,games,2026-11-29,https://share.evernote.com/note/d8ea9e2c-ef50-4f44-b962-1840f2cf426e,,"The Exploratorium, SF",Y,Y
 futoshiki,Y,N,Futoshiki solver using MiniZinc and js (superceded by futoshiki-hints),,,,games,,,futoshiki-hints,,Y,N
 futoshiki-hints,Y,Y,Futoshiki puzzle hints for humans,https://github.com/tomwhite/futoshiki-hints,https://github.com/tomwhite/futoshiki-hints,,games,2021-02-01,https://share.evernote.com/note/528855e5-36e5-4e28-9012-cfed7b0e046b,futoshiki,,Y,Y
 ga,Y,N,A simple Java package for writing genetic algorithms (GAs).,,https://github.com/tomwhite/ga,,,,,,,Y,Y

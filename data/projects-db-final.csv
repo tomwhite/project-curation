@@ -72,6 +72,7 @@ guac,Y,N,Exploring the genetic code,,https://github.com/tomwhite/guac,,"visualiz
 gutted,Y,N,Investigating gut health,,,,,,https://share.evernote.com/note/8bad1f9f-b89e-cf0f-a4fd-41cd0d4be9f4,,,Y,N
 hadoopbook.com,Y,N,"Example source code accompanying O'Reilly's ""Hadoop: The Definitive Guide"" by Tom White",http://www.hadoopbook.com/,https://github.com/tomwhite/hadoop-book,,hadoop,,,,,Y,Y
 heightcharts,Y,N,"Height data for the girls, and code to produce charts",,,,"family,visualization",,,,,Y,N
+hip,Y,N,Analysing Martin Gardner's Hip game,,,,"games,gardner,maths",,,,,Y,N
 hla-prs-toolkit,N,N,Webapp (that I wrote) to run T1D PRS,,,,t1d,,"https://share.evernote.com/note/6e9ff10e-ebdb-1c5b-65ea-153b11205697, https://share.evernote.com/note/73278814-0052-355d-bdc4-e9890116b591",,,Y,N
 house-hunting,Y,N,Scripts for visualizing local house prices when we bought Berllan,,,,home,,,,,N,N
 how-far-away-is-the-sea,Y,Y,An app for calculating the shortest distance to the sea from any point on Earth.,https://how-far-away-is-the-sea.appspot.com/,https://github.com/tomwhite/how-far-away-is-the-sea,,"geo,maths,visualization",2012-12-31,https://share.evernote.com/note/a4778f66-20dc-40b7-af1d-e16dcdeb7593,,,Y,Y
@@ -180,6 +181,7 @@ webcam,Y,N,Java program to capture webcam image (for Set),,,,,,https://share.eve
 whats-for-dinner,Y,N,Unfinished code to analyse food diary to suggest what to have for dinner,,,,home,,,,,N,N
 wordcloud,Y,N,Generate a word cloud of my projects using Evernote tags,,,,visualization,,,,,N,N
 workhouse,Y,N,Analysis of Crickhowell workhouse data,,,,local-history,,,,,N,N
+zavrotsky,Y,N,Animated Zavrotsky paths,,,,"gardner,maths,visualization",,,,,Y,N
 zx81,Y,N,"Audio files of my ZX81 tapes, plus other resources",,,,retro-computing,,https://share.evernote.com/note/751668ba-bd93-41cc-b471-258a8838fc97,zx81-frogging,,N,N
 zx81-dat-tape-reader,N,N,Read data from .wav samples of old ZX81 data tapes,,https://github.com/mvindahl/zx81-dat-tape-reader,,retro-computing,,,,,Y,Y
 zx81-frogging,Y,Y,The first program I ever wrote,http://tom-e-white.com/zx81-frogging/web/frogging.html,https://github.com/tomwhite/zx81-frogging,,"games,retro-computing",2018-01-01,,,,Y,Y

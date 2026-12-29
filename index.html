@@ -103,6 +103,9 @@
             const desc = body.appendChild(document.createElement("p"));
             desc.className = "card-text";
             desc.textContent = d.description;
+            const topics = body.appendChild(document.createElement("p"));
+            topics.className = "card-text";
+            topics.textContent = d.topics;
             if (d.homepage) {
                 const moreLink = body.appendChild(document.createElement("a"));
                 moreLink.href = d.homepage;
